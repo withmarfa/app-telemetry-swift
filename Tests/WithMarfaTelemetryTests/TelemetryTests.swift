@@ -191,7 +191,8 @@ struct Loops {
         telemetry.isEnabled = false
         telemetry.isEnabled = true
         telemetry.report(type: "loop", sentence: "again", during: "drain")
-        telemetry.configure(.init(destination: try destination(), serviceName: "marfa-browser", serviceVersion: "1.2.3"))
+        telemetry.configure(
+            .init(destination: try destination(), serviceName: "marfa-browser", serviceVersion: "1.2.3"))
         telemetry.report(type: "loop", sentence: "again", during: "drain")
         await telemetry.flush()
         #expect(try sent(recorder).count == 1)
