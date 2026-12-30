@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "WithMarfaTelemetry", targets: ["WithMarfaTelemetry"])
     ],
     dependencies: [
-        .package(url: "https://github.com/withmarfa/marfa-swift", from: "0.0.67")
+        .package(url: "https://github.com/withmarfa/marfa-swift", from: "0.0.191")
     ],
     targets: [
         .target(
